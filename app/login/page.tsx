@@ -15,7 +15,7 @@ export default function LoginPage() {
       setError("Please enter a valid email address");
       return;
     }
-z
+
     router.push("/dashboard");
   };
 
